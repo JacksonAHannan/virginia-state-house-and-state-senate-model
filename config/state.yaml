@@ -1,0 +1,16 @@
+schema_version: 1
+state:
+  name: "Virginia"
+  postal_code: "VA"
+  fips_code: "51"
+legislature:
+  lower_chamber: "House"
+  upper_chamber: "Senate"
+sources:
+  official_legislature: null
+  official_elections: null
+status:
+  election_adapter: planned
+  geography_adapter: planned
+  legislative_adapter: planned
+
